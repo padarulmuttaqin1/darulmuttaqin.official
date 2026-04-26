@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Hubungi Kami - Panti Asuhan Darul Muttaqin</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <style>
+    /* THEME RADIANT BLUE - VERTICAL EDITION */
+    :root {
+      --deep-blue: #0f172a;
+      --ocean-blue: #1e40af;
+      --electric-blue: #3b82f6;
+      --cyan-bright: #06b6d4;
+      --bg-light: #f8fafc;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--bg-light);
+      background-image: 
+        radial-gradient(at 0% 0%, rgba(59, 130, 246, 0.1) 0px, transparent 50%),
+        radial-gradient(at 100% 100%, rgba(6, 182, 212, 0.1) 0px, transparent 50%);
+      color: var(--deep-blue);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* NAVBAR */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: rgba(255, 255, 255, 0.9);
+      padding: 15px 8%;
+      box-shadow: 0 2px 15px rgba(0, 0, 0, 0.05);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      backdrop-filter: blur(10px);
+    }
+
+    .navbar img { height: 45px; }
+
+    .navbar-menu a {
+      text-decoration: none;
+      color: #475569;
+      font-weight: 700;
+      font-size: 13px;
+      text-transform: uppercase;
+      margin-left: 20px;
+    }
+
+    /* CONTAINER */
+    .wrapper {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      padding: 60px 20px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 700px;
+      background: #ffffff;
+      padding: 50px 40px;
+      border-radius: 40px;
+      box-shadow: 0 30px 60px rgba(15, 23, 42, 0.08);
+      border: 1px solid #f1f5f9;
+      animation: fadeInUp 0.8s ease-out;
+    }
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 36px;
+      font-weight: 800;
+      margin-bottom: 40px;
+      color: var(--deep-blue);
+    }
+
+    /* LIST VERTIKAL KEBAWAH */
+    .contact-list {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    .contact-card {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      padding: 20px 25px;
+      background: #f8fafc;
+      border-radius: 25px;
+      text-decoration: none;
+      color: inherit;
+      border: 1.5px solid transparent;
+      transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    }
+
+    .contact-card:hover {
+      transform: translateX(10px);
+      background: #ffffff;
+      border-color: var(--electric-blue);
+      box-shadow: 0 15px 30px rgba(37, 99, 235, 0.1);
+    }
+
+    .contact-card i {
+      font-size: 22px;
+      color: var(--electric-blue);
+      background: #ffffff;
+      width: 50px;
+      height: 50px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 15px;
+      box-shadow: 0 5px 10px rgba(0,0,0,0.05);
+      transition: 0.3s;
+    }
+
+    .contact-card:hover i {
+      background: var(--electric-blue);
+      color: #fff;
+    }
+
+    .text-box {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .label {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--cyan-bright);
+      margin-bottom: 2px;
+    }
+
+    .value {
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--deep-blue);
+    }
+
+    /* FOOTER */
+    footer {
+      text-align: center;
+      padding: 30px;
+      color: #94a3b8;
+      font-size: 14px;
+    }
+
+    @media (max-width: 600px) {
+      .container { padding: 40px 20px; }
+      h1 { font-size: 28px; }
+      .value { font-size: 15px; }
+      .navbar-menu { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar">
+    <img src="Panti.png" alt="Logo Panti" />
+    <div class="navbar-menu">
+      <a href="index.html">Beranda</a>
+      <a href="Galeri.html">Galeri</a>
+      <a href="Syarat.html">Pendaftaran</a>
+    </div>
+  </nav>
+
+  <div class="wrapper">
+    <div class="container">
+      <h1>Hubungi Kami</h1>
+      
+      <div class="contact-list">
+        <a href="https://instagram.com/pa_darulmuttaqin" target="_blank" class="contact-card">
+          <i class="fab fa-instagram"></i>
+          <div class="text-box">
+            <span class="label">Instagram</span>
+            <span class="value">@pa_darulmuttaqin</span>
+          </div>
+        </a>
+
+        <a href="tel:(0343)428564" class="contact-card">
+          <i class="fas fa-phone-alt"></i>
+          <div class="text-box">
+            <span class="label">Telepon Kantor</span>
+            <span class="value">(0343) 428564</span>
+          </div>
+        </a>
+
+        <div class="contact-card">
+          <i class="fas fa-map-marked-alt"></i>
+          <div class="text-box">
+            <span class="label">Alamat Lengkap</span>
+            <span class="value">Jl. Raya Tambak Rejo No.04, Pasuruan</span>
+          </div>
+        </div>
+
+        <a href="https://wa.me/6282245185893" target="_blank" class="contact-card" style="border-left: 5px solid #22c55e;">
+          <i class="fab fa-whatsapp" style="color: #22c55e;"></i>
+          <div class="text-box">
+            <span class="label" style="color: #22c55e;">WhatsApp</span>
+            <span class="value">Klik Chat Sekarang</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    &copy; 2026 Panti Asuhan Darul Muttaqin Pasuruan.
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Donasi - Panti Asuhan Darul Muttaqin</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet" />
+  <style>
+    * {
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      background: linear-gradient(to bottom right, #dbeeff, #ffffff);
+      color: #2c3e50;
+    }
+
+    header {
+      background: linear-gradient(to right, #0077b6, #00b4d8);
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+      animation: slideDown 1s ease;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 30px;
+      background: white;
+      border-radius: 16px;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08);
+      animation: fadeInUp 1s ease;
+    }
+
+    h2 {
+      color: #0077b6;
+      margin-bottom: 10px;
+    }
+
+    p {
+      line-height: 1.7;
+      font-size: 1.1rem;
+    }
+
+    .rekening {
+      background: #e0f7fa;
+      padding: 20px;
+      border-left: 5px solid #00bcd4;
+      border-radius: 10px;
+      margin-top: 20px;
+    }
+
+    .rekening strong {
+      display: block;
+      margin-bottom: 5px;
+      font-size: 1.15rem;
+    }
+
+    .qr-section {
+      text-align: center;
+      margin-top: 40px;
+    }
+
+    .qr-section img {
+      width: 220px;
+      border-radius: 12px;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+      transition: transform 0.3s ease;
+    }
+
+    .qr-section img:hover {
+      transform: scale(1.05);
+    }
+
+    .note {
+      margin-top: 20px;
+      background: #fef9c3;
+      padding: 15px;
+      border-left: 5px solid #facc15;
+      border-radius: 8px;
+      font-size: 1rem;
+      color: #5c4700;
+    }
+
+    footer {
+      background-color: #0077b6;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 60px;
+    }
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes slideDown {
+      from { opacity: 0; transform: translateY(-30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2rem;
+      }
+
+      .container {
+        margin: 20px;
+        padding: 20px;
+      }
+
+      .qr-section img {
+        width: 160px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Donasi untuk Masa Depan Anak Yatim</h1>
+  </header>
+
+  <div class="container">
+    <h2>Bersama Kita Bisa Membantu</h2>
+    <p>
+      Mari bersama-sama meringankan beban anak-anak yatim dan memberikan harapan masa depan yang lebih baik.
+      Donasi Anda akan digunakan untuk kebutuhan harian, pendidikan, dan kegiatan positif lainnya.
+    </p>
+
+    <div class="rekening">
+      <strong>Transfer Bank</strong>
+      Bank Mandiri<br />
+      Nomor Rekening: <strong>1234 5678 9012 3456</strong><br />
+      Atas Nama: <strong>Panti Asuhan Darul Muttaqin</strong>
+    </div>
+
+    <div class="qr-section">
+      <p>Scan QRIS berikut untuk donasi digital:</p>
+      <img src="qris.jpeg" alt="QRIS Donasi" />
+    </div>
+
+    <div class="note">
+      Setelah transfer, Anda dapat mengonfirmasi melalui WhatsApp: <strong>0812-3456-7890</strong>
+    </div>
+  </div>
+
+  <footer>
+    &copy; 2025 Panti Asuhan Darul Muttaqin. Terima kasih atas donasi Anda.
+  </footer>
+
+</body>
+</html>

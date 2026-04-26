@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pendaftaran Anak Asuh - Darul Muttaqin</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <style>
+    /* RESET & BASE STYLES */
+    :root {
+      --deep-blue: #0f172a;
+      --ocean-blue: #1e40af;
+      --electric-blue: #3b82f6;
+      --cyan-bright: #06b6d4;
+      --bg-body: #f8fafc;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--bg-body);
+      /* Gradient halus yang aman di semua browser */
+      background-image: radial-gradient(circle at 50% 0%, rgba(59, 130, 246, 0.1) 0%, transparent 70%);
+      color: #1e293b;
+      line-height: 1.6;
+      padding: 40px 20px;
+    }
+
+    /* CONTAINER UTAMA */
+    .container {
+      max-width: 850px;
+      margin: 0 auto;
+      background: #ffffff;
+      padding: 50px 40px;
+      border-radius: 30px;
+      box-shadow: 0 20px 50px rgba(15, 23, 42, 0.1);
+      position: relative;
+      overflow: hidden;
+      border: 1px solid #e2e8f0;
+      animation: fadeInUp 0.8s ease;
+    }
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* JUDUL */
+    h1 {
+      color: var(--ocean-blue);
+      text-align: center;
+      font-size: 32px;
+      font-weight: 800;
+      margin-bottom: 10px;
+      letter-spacing: -0.5px;
+    }
+
+    .subtitle {
+      text-align: center;
+      color: #64748b;
+      margin-bottom: 40px;
+      font-size: 16px;
+    }
+
+    /* SECTION TITLES */
+    h2 {
+      margin-top: 35px;
+      margin-bottom: 15px;
+      color: var(--deep-blue);
+      font-size: 20px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    h2::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: #e2e8f0;
+    }
+
+    /* LIST STYLING */
+    ul, ol {
+      margin-left: 20px;
+      margin-bottom: 20px;
+    }
+
+    li {
+      margin-bottom: 10px;
+      padding-left: 5px;
+      color: #334155;
+    }
+
+    /* CONTACT BOX */
+    .contact-box {
+      margin-top: 40px;
+      background-color: #f0f9ff;
+      padding: 25px;
+      border-radius: 20px;
+      border: 1px solid #bae6fd;
+    }
+
+    .contact-box p {
+      margin: 10px 0;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 600;
+      color: var(--deep-blue);
+    }
+
+    .contact-box i {
+      color: var(--electric-blue);
+      font-size: 18px;
+    }
+
+    /* TOMBOL ACTION */
+    .btn-wa {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin-top: 30px;
+      padding: 16px 35px;
+      background: linear-gradient(135deg, var(--electric-blue), var(--ocean-blue));
+      color: white;
+      text-decoration: none;
+      border-radius: 50px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      transition: all 0.3s ease;
+      box-shadow: 0 10px 20px rgba(59, 130, 246, 0.3);
+    }
+
+    .btn-wa:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 15px 30px rgba(59, 130, 246, 0.4);
+      filter: brightness(1.1);
+    }
+
+    /* BACK LINK */
+    .btn-back {
+      display: block;
+      text-align: center;
+      margin-top: 30px;
+      color: #94a3b8;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .btn-back:hover {
+      color: var(--electric-blue);
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 600px) {
+      body { padding: 20px 10px; }
+      .container { padding: 30px 20px; border-radius: 20px; }
+      h1 { font-size: 24px; }
+      .btn-wa { width: 100%; justify-content: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>Pendaftaran Anak Asuh Baru</h1>
+    <p class="subtitle">Panti Asuhan <strong>Darul Muttaqin Pasuruan</strong> memberikan kesempatan bagi masa depan mereka.</p>
+
+    <h2>Syarat Pendaftaran</h2>
+    <ol>
+      <li>Anak laki-laki usia 9 tahun - 16 tahun (SD - SMP - SMK)</li>
+      <li>Berkemauan kuat untuk menerima pendidikan dan belajar</li>
+      <li>Mendapat izin dari orangtua/wali</li>
+      <li>Bersedia tinggal di asrama dan mematuhi peraturan asrama</li>
+      <li>Surat pernyataan tidak mampu dari orangtua/wali</li>
+      <li>Fotokopi akte kelahiran dan kartu keluarga</li>
+      <li>Ijazah, SKHU, dan rapor (untuk pendidikan formal)</li>
+      <li>Surat keterangan pindah sekolah (jika sebelumnya sudah bersekolah)</li>
+      <li>Foto berwarna ukuran 3x4</li>
+    </ol>
+
+    <h2>Fasilitas yang Didapatkan</h2>
+    <ul>
+      <li>Asrama tempat tinggal gratis</li>
+      <li>Biaya pendidikan penuh (SD-SMP-SMK)</li>
+      <li>Alat tulis, seragam, dan kebutuhan sekolah lainnya</li>
+      <li>Makan terjamin 3x sehari</li>
+      <li>Uang saku bulanan</li>
+    </ul>
+
+    <div class="contact-box">
+      <p><i class="fas fa-map-marker-alt"></i> Lokasi: Jl. Raya Tambakrejo No.4, Kraton, Pasuruan</p>
+    </div>
+
+    <a href="https://wa.me/6282245185893" class="btn-wa" target="_blank">
+      <i class="fab fa-whatsapp"></i> Hubungi via WhatsApp
+    </a>
+
+    <a href="index.html" class="btn-back">
+      <i class="fas fa-arrow-left"></i> Kembali ke Beranda
+    </a>
+  </div>
+
+</body>
+</html>
